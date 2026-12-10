@@ -18,7 +18,7 @@ main:
   #   url: /year-archive/
 
   - title: "Presentations"
-  url: /files/GloWify_UniReps2026_poster.pdf
+    url: /files/GloWify_UniReps2026_poster.pdf
    
 
   # - title: "Teaching"
